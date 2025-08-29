@@ -1,7 +1,8 @@
 # Local BLAST pipeline
 
 ## Usage
-
+Prior to running make sure to install dependecies present in requirements.txt. \
+\
 Run the pipeline using the following command:
 
 ```bash
