@@ -1,0 +1,4 @@
+qseqid	sseqid	pident	length	mismatch	gapopen	gaps	qstart	qend	sstart	send	evalue	bitscore	qlen	slen	qcovs	qcovhsp	sstrand
+gadA	gadA	100.0	273	0	0	0	1	273	1	273	1.61e-147	505	273	273	100	100	plus
+gadB	gadB	100.0	262	0	0	0	1	262	1	262	2.01e-141	484	262	262	100	100	plus
+gadC	gadC	100.0	266	0	0	0	1	266	1	266	1.22e-143	492	266	266	100	100	plus
